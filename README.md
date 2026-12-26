@@ -1,4 +1,4 @@
-# Edu Learn
+# 📖Edu Learn
 
 A multi-page e-learning and course discovery web platform designed to help learners explore courses, read educational articles, view instructor/team details, sign in, and reach out through a structured frontend experience.
 
