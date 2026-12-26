@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Build practical skills with flexible, self-paced courses in web development, data, design, and marketing." />
+    <meta name="theme-color" content="#10172a" />
+    <title>EduLearn — Learn skills that move you forward</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css" />
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/upgrade.css">
+</head>
+<body class="home-page">
+    <!-- ===== TOP ANNOUNCEMENT BAR ===== -->
+    <div class="top-bar">
+        <div class="container">
+            <span><i class="fas fa-bolt"></i> Practical, self-paced learning</span>
+            <span><i class="fas fa-laptop"></i> Learn on any device</span>
+            <span><i class="fas fa-compass"></i> 4 focused learning tracks</span>
+        </div>
+    </div>
+
+    <!-- ===== HEADER / NAVIGATION ===== -->
+    <header class="header" id="header">
+        <nav class="navbar container">
+            <div class="logo">
+                <a href="index.html">
+                    <i class="fas fa-graduation-cap"></i>
+                    Edu<span>Learn</span>
+                </a>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link active">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="courses.html" class="nav-link">Courses</a></li>
+                <li><a href="blog.html" class="nav-link">Blog</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+                <li><a href="login.html" class="nav-link btn-nav">Login</a></li>
+            </ul>
+            <button class="hamburger" id="hamburger" type="button" aria-label="Open navigation menu" aria-controls="navMenu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- ===== HERO SECTION ===== -->
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="hero-content container">
+            <div class="hero-text">
+                <span class="hero-badge"><i class="fas fa-sparkles"></i> Learn something that moves you forward</span>
+                <h1>Build skills for <span>what's next.</span></h1>
+                <p>Practical, self-paced courses in web development, data, design, and marketing. Pick a path, learn by doing, and keep your progress in one place.</p>
+                <form class="hero-search" id="courseQuickSearch" action="courses.html" method="get" role="search">
+                    <label class="sr-only" for="quickSearchInput">What do you want to learn?</label>
+                    <i class="fas fa-search" aria-hidden="true"></i>
+                    <input id="quickSearchInput" name="search" type="search" placeholder="What do you want to learn?" autocomplete="off" />
+                    <button class="btn btn-primary" type="submit">Find a course <i class="fas fa-arrow-right"></i></button>
+                </form>
+                <div class="hero-buttons">
+                    <a href="courses.html" class="btn btn-primary">
+                        <i class="fas fa-compass"></i> Explore all courses
+                    </a>
+                    <a href="#how-it-works" class="btn btn-secondary">
+                        <i class="fas fa-play-circle"></i> How it works
+                    </a>
+                </div>
+                <div class="hero-stats">
+                    <div>
+                        <h3>12</h3>
+                        <p>Courses to explore</p>
+                    </div>
+                    <div>
+                        <h3>4.7★</h3>
+                        <p>Average course rating</p>
+                    </div>
+                    <div>
+                        <h3>4</h3>
+                        <p>Learning tracks</p>
+                    </div>
+                    <div>
+                        <h3>40h</h3>
+                        <p>Per course</p>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="images/art/hero.svg" alt="Learning Illustration" />
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FEATURES SECTION ===== -->
+    <section class="features section-padding">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Why Choose Us</span>
+                <h2>Learning that fits <span>real life</span></h2>
+                <p>Clear lessons, useful practice, and the flexibility to make progress at your own pace.</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card" data-aos="fade-up">
+                    <div class="feature-icon">
+                        <i class="fas fa-chalkboard-teacher"></i>
+                    </div>
+                    <h3>Focused learning paths</h3>
+                    <p>Explore practical courses across web development, data, design, and marketing.</p>
+                </div>
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="feature-icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h3>Learn by doing</h3>
+                    <p>Build understanding through hands-on projects and examples grounded in real skills.</p>
+                </div>
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="feature-icon">
+                        <i class="fas fa-certificate"></i>
+                    </div>
+                    <h3>Learn at your pace</h3>
+                    <p>Start when it works for you and revisit your learning as you go.</p>
+                </div>
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="feature-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Keep your progress</h3>
+                    <p>Save courses and track lesson progress with the built-in My Learning tools.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== POPULAR COURSES SECTION ===== -->
+    <section class="popular-courses section-padding bg-light">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Our Courses</span>
+                <h2>Find your next <span>skill</span></h2>
+                <p>Browse the courses already in the EduLearn catalog and choose what interests you.</p>
+            </div>
+            <div class="courses-grid" id="popularCourses">
+                <!-- Courses will be loaded dynamically via JavaScript -->
+            </div>
+            <div class="text-center">
+                <a href="courses.html" class="btn btn-primary">View All Courses</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== LEARNING PATH SECTION ===== -->
+    <section class="learning-benefits section-padding" id="how-it-works">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Your next steps</span>
+                <h2>A simple way to <span>make progress</span></h2>
+                <p>Everything you need to get started is already here.</p>
+            </div>
+            <div class="learning-benefits-grid">
+                <article class="learning-benefit-card">
+                    <span class="learning-step">01</span>
+                    <div class="feature-icon"><i class="fas fa-compass"></i></div>
+                    <h3>Choose a direction</h3>
+                    <p>Explore the catalog by topic, rating, or the skill you want to develop.</p>
+                </article>
+                <article class="learning-benefit-card">
+                    <span class="learning-step">02</span>
+                    <div class="feature-icon"><i class="fas fa-book-open"></i></div>
+                    <h3>Learn in small steps</h3>
+                    <p>Enroll in a course and work through the material on your own schedule.</p>
+                </article>
+                <article class="learning-benefit-card">
+                    <span class="learning-step">03</span>
+                    <div class="feature-icon"><i class="fas fa-chart-line"></i></div>
+                    <h3>See your progress</h3>
+                    <p>Use My Learning to revisit enrolled courses and record lesson progress.</p>
+                </article>
+            </div>
+            <div class="text-center">
+                <a href="courses.html" class="btn btn-secondary">Browse learning tracks <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CTA SECTION ===== -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Make your next hour count.</h2>
+                <p>Choose a course, learn at your own pace, and keep your progress ready for next time.</p>
+                <a href="login.html" class="btn btn-primary btn-large">
+                    <i class="fas fa-arrow-right"></i> Get started
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <div class="logo">
+                        <a href="index.html">
+                            <i class="fas fa-graduation-cap"></i>
+                            Edu<span>Learn</span>
+                        </a>
+                    </div>
+                    <p>Empowering learners worldwide with quality education and practical skills for the digital age.</p>
+                    <div class="social-links">
+                        <a href="contact.html" aria-label="Contact EduLearn"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="courses.html">Courses</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h3>Popular Courses</h3>
+                    <ul>
+                        <li><a href="courses.html?cat=web">Web Development</a></li>
+                        <li><a href="courses.html?cat=data">Data Science</a></li>
+                        <li><a href="courses.html?cat=design">UI/UX Design</a></li>
+                        <li><a href="courses.html?cat=marketing">Digital Marketing</a></li>
+                        <li><a href="courses.html?search=Python">Python Programming</a></li>
+                    </ul>
+                </div>
+                <div class="footer-newsletter">
+                    <h3>Newsletter</h3>
+                    <p>Subscribe to get the latest updates and offers.</p>
+                    <form id="newsletterForm">
+                        <input type="email" placeholder="Your Email" required />
+                        <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 EduLearn. All Rights Reserved. | Made with <i class="fas fa-heart"></i> for education</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===== BACK TO TOP BUTTON ===== -->
+    <button id="backToTop" class="back-to-top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Custom JavaScript -->
+    <script src="js/script.js"></script>
+<script src="js/upgrade.js"></script>
+</body>
+</html>
