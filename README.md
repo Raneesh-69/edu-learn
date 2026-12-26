@@ -6,7 +6,7 @@ Edu Learn organizes its interface inside `edulearn-project/` with dedicated view
 
 🚀 Live Demo
 
-Repository: https://github.com/Raneesh-69/edu-learn.git
+Repository: https://edulearn19.netlify.app/
 
 ---
 
